@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enter Access Code</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+<div class="access-form">
+    <h2>Enter Access Code</h2>
+    {% if error %}
+        <div class="error">{{ error }}</div>
+    {% endif %}
+    <form method="POST">
+        <input type="password" name="code" placeholder="Access Code" required>
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<style>
+.access-form {
+    max-width: 400px;
+    margin: 150px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.access-form input {
+    width: 90%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #bbb;
+    font-size: 1rem;
+}
+.access-form button {
+    width: 50%;
+    padding: 12px;
+    background: #003366;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+.access-form button:hover {
+    background: #002244;
+}
+.error {
+    color: red;
+    margin-bottom: 15px;
+}
+</style>
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CCI Rwanda – Urumuri Gallery</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='gallery.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-left">
+            <img src="{{ url_for('static', filename='Logo.png') }}" alt="CCI Urumuri Logo" class="logo-left">
+        </div>
+
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="#gallery-section">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <img src="{{ url_for('static', filename='CCI_Rwanda.jpg') }}" alt="CCI Rwanda Logo" class="logo-right">
+        </div>
+    </nav>
+
+    <!-- Gallery Section -->
+    <section id="gallery-section" class="section">
+        <h2>Gallery</h2>
+
+        <div class="gallery-grid">
+
+            <!-- Video -->
+            <div class="gallery-item">
+                <video controls>
+                    <source src="{{ url_for('static', filename='MillionDollarProject.mp4') }}">
+                    Your browser does not support the video tag.
+                </video>
+                <p>Urumuri Program Introduction</p>
+            </div>
+
+            <!-- Image 1 -->
+            <div class="gallery-item">
+                <img src="{{ url_for('static', filename='Workshop.jpg') }}" alt="Creative Workshop">
+                <p>Creative Workshop</p>
+            </div>
+
+            <!-- Image 2 -->
+            <div class="gallery-item">
+                <img src="{{ url_for('static', filename='Zaria.jpg') }}" alt="Youth Coding Session">
+                <p>Youth Coding Session</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>© 2025 CCI Rwanda – Urumuri Program | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

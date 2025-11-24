@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CCI Rwanda – Urumuri Program</title>
+    
+    <!-- Correct Flask Static Path -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-left">
+            <img src="{{ url_for('static', filename='Logo.png') }}" alt="CCI Urumuri Logo" class="logo-left">
+        </div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#initiatives">Initiatives</a></li>
+            <li><a href="/db">Suggestions</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <img src="{{ url_for('static', filename='CCI_Rwanda.jpg') }}" alt="CCI Rwanda" class="logo-right">
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header id="home">
+        <div class="header-content">
+            <h1>Welcome to <span>Urumuri</span></h1>
+            <p>Empowering Rwanda’s youth through innovation, creativity, and skill-building.</p>
+            <button id="learnMoreBtn">Learn More</button>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Urumuri</h2>
+        <p>
+            Urumuri is a national youth empowerment initiative by Career Guidance, Counseling, 
+            and Inspirations (CCI Rwanda). The program builds confidence, leadership, 
+            creativity, and innovation among young people across the country.
+        </p>
+    </section>
+
+    <!-- Initiatives Section -->
+    <section id="initiatives" class="section">
+        <h2>Our Initiatives</h2>
+        <p>We are still building our initiatives. Share your ideas and suggestions below!</p>
+
+        <div class="card">
+            <h3>Suggestion Box</h3>
+            <p>Have an idea for a project or activity? Submit it below!</p>
+
+            <form action="/submit" method="POST" class="suggestion-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <textarea name="suggestion" placeholder="Your Suggestion" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>© 2025 CCI Rwanda – Urumuri Program | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Suggestion Database</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+<h2 style="text-align:center; margin-top:30px;">Submitted Suggestions</h2>
+
+<table class="db-table">
+    <tr>
+        <th>Name</th>
+        <th>Suggestion</th>
+        <th>Date</th>
+    </tr>
+
+    {% for row in suggestions %}
+    <tr>
+        <td>{{ row[1] }}</td>
+        <td>{{ row[2] }}</td>
+        <td>{{ row[3] }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<style>
+.db-table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+.db-table th, .db-table td {
+    border: 1px solid #888;
+    padding: 10px;
+    text-align: left;
+}
+.db-table th {
+    background: #003366;
+    color: white;
+}
+</style>
+
+</body>
+</html>
